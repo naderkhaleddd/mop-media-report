@@ -14,6 +14,10 @@ header h1{margin:10px 0 2px;font-size:26px}header p{margin:0;color:#dbe7f7}
 .card .lbl{color:var(--mut);font-size:14px}.card .val{font-size:32px;font-weight:800;color:var(--navy)}
 h2{color:var(--navy);border-right:5px solid var(--gold);padding-right:10px}
 .post{background:#fff;border-radius:14px;padding:16px;margin:10px 0;box-shadow:0 2px 8px rgba(10,31,61,.06)}
+.rank{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#0a1f3d;font-weight:800;margin-left:8px}
+.bar{height:8px;background:#e8edf5;border-radius:99px;margin-top:10px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),#0a1f3d);border-radius:99px}
+.card{transition:transform .15s}.card:hover{transform:translateY(-3px)}
 a{color:#0b5cad;text-decoration:none;font-weight:600}
 #gate{position:fixed;inset:0;background:linear-gradient(135deg,var(--navy),#123a6d);display:flex;align-items:center;justify-content:center;z-index:9}
 .box{background:transparent;padding:10px;width:min(94vw,460px);text-align:center;color:#fff}
@@ -36,7 +40,7 @@ footer{text-align:center;color:var(--mut);padding:22px;font-size:13px}
 <div class="wrap" id="app" style="display:none">
 <div class="grid" id="stats"></div>
 <h2>نمو المتابعين (آخر 30 يوم)</h2><canvas id="chart" width="1000" height="220"></canvas>
-<h2>منشورات الأسبوع (18–24 ديسمبر 2026)</h2><div id="posts"></div>
+<h2>منشورات الأسبوع — مرتبة من الأكثر تفاعلًا</h2><div id="posts"></div>
 </div>
 <footer>بيانات عامة ظاهرة لزوار الصفحة الرسمية EgyptMOPMR · تُحدَّث يوميًا تلقائيًا</footer>
 <script>
@@ -57,7 +61,9 @@ async function load(){
   ['متوسط التفاعل للمنشور',w.posts_count?Math.round((w.comments_total+w.shares_total)/w.posts_count):0],
   ['آخر تحديث',d.date],['تغيّر المتابعين اليوم',d.followers_delta??'يبدأ من بكرة']];
  stats.innerHTML=cards.map(c=>`<div class="card"><div class="lbl">${c[0]}</div><div class="val">${c[1]}</div></div>`).join('');
- posts.innerHTML=(d.posts||[]).map(p=>`<div class="post"><b>${p.title||''}</b><br><small>${p.date||''} · تعليقات ${p.comments??0} · مشاركات ${p.shares??0}</small> · <a href="${p.link}" target="_blank">فتح على فيسبوك</a></div>`).join('')
+ const sorted=[...(d.posts||[])].sort((a,b)=>((b.comments||0)+(b.shares||0))-((a.comments||0)+(a.shares||0)));
+ const maxE=Math.max(1,...sorted.map(p=>(p.comments||0)+(p.shares||0)));
+ posts.innerHTML=sorted.map((p,i)=>{const e=(p.comments||0)+(p.shares||0);return `<div class="post"><span class="rank">${i+1}</span><b>${p.title||''}</b><br><small>${p.date||''} · تعليقات ${p.comments??0} · مشاركات ${p.shares??0} · إجمالي التفاعل ${e}</small><div class="bar"><i style="width:${Math.round(e/maxE*100)}%"></i></div></div>`}).join('')
   ||'<div class="post">لا توجد منشورات مرصودة في آخر تحديث.</div>';
  try{const hist=await(await fetch('data/history.json?t='+Date.now())).json();draw(hist)}catch(e){}
 }
