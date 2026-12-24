@@ -1,0 +1,957 @@
+{
+ "from": "2026-11-24",
+ "to": "2026-12-24",
+ "posts_count": 85,
+ "comments_total": 2956,
+ "shares_total": 3090,
+ "note": "reach/views/reactions admin-only; engagement = visible comments+shares; pricing post shares displayed 1.9K",
+ "best_time_buckets_excl_outlier": {
+  "مساءً 17–20": {
+   "posts": 32,
+   "avg_engagement": 35.1,
+   "median": 16.0,
+   "total": 1122
+  },
+  "ظهرًا 12–16": {
+   "posts": 19,
+   "avg_engagement": 32.3,
+   "median": 19,
+   "total": 613
+  },
+  "ليلًا 21–23": {
+   "posts": 19,
+   "avg_engagement": 13.7,
+   "median": 7,
+   "total": 261
+  },
+  "صباحًا 5–11": {
+   "posts": 14,
+   "avg_engagement": 23.9,
+   "median": 16.0,
+   "total": 335
+  }
+ },
+ "by_weekday_excl_outlier": {
+  "Thursday": {
+   "posts": 13,
+   "avg_engagement": 22.3,
+   "median": 18,
+   "total": 290
+  },
+  "Wednesday": {
+   "posts": 16,
+   "avg_engagement": 26.4,
+   "median": 18.0,
+   "total": 423
+  },
+  "Tuesday": {
+   "posts": 19,
+   "avg_engagement": 37.5,
+   "median": 16,
+   "total": 712
+  },
+  "Monday": {
+   "posts": 14,
+   "avg_engagement": 16.6,
+   "median": 18.0,
+   "total": 233
+  },
+  "Sunday": {
+   "posts": 11,
+   "avg_engagement": 24.1,
+   "median": 14,
+   "total": 265
+  },
+  "Saturday": {
+   "posts": 5,
+   "avg_engagement": 38.8,
+   "median": 26,
+   "total": 194
+  },
+  "Friday": {
+   "posts": 6,
+   "avg_engagement": 35.7,
+   "median": 12.0,
+   "total": 214
+  }
+ },
+ "by_type_excl_outlier": {
+  "photo": {
+   "posts": 43,
+   "avg_engagement": 34.7,
+   "median": 19,
+   "total": 1490
+  },
+  "shared": {
+   "posts": 27,
+   "avg_engagement": 8.7,
+   "median": 7,
+   "total": 234
+  },
+  "video": {
+   "posts": 14,
+   "avg_engagement": 43.4,
+   "median": 20.0,
+   "total": 607
+  }
+ },
+ "top_posts": [
+  {
+   "date": "2026-12-09",
+   "time": "23:57",
+   "type": "photo",
+   "comments": 1815,
+   "shares": 1900,
+   "title": "بيان لجنة التسعير",
+   "engagement": 3715
+  },
+  {
+   "date": "2026-12-08",
+   "time": "20:40",
+   "type": "video",
+   "comments": 47,
+   "shares": 147,
+   "title": "لحظات فارقة في مستقبل التعدين",
+   "engagement": 194
+  },
+  {
+   "date": "2026-12-02",
+   "time": "13:35",
+   "type": "photo",
+   "comments": 16,
+   "shares": 149,
+   "title": "نفي ما تم تداوله",
+   "engagement": 165
+  },
+  {
+   "date": "2026-12-04",
+   "time": "20:50",
+   "type": "photo",
+   "comments": 96,
+   "shares": 57,
+   "title": "منظومة تقييم أداء العاملين",
+   "engagement": 153
+  },
+  {
+   "date": "2026-12-22",
+   "time": "20:00",
+   "type": "photo",
+   "comments": 122,
+   "shares": 18,
+   "title": "تكليف المهندسة سوزان حمدي رئيسًا لإيجاس",
+   "engagement": 140
+  },
+  {
+   "date": "2026-12-08",
+   "time": "17:29",
+   "type": "photo",
+   "comments": 42,
+   "shares": 45,
+   "title": "من مقر هيئة الثروة المعدنية",
+   "engagement": 87
+  },
+  {
+   "date": "2026-12-12",
+   "time": "20:38",
+   "type": "photo",
+   "comments": 47,
+   "shares": 30,
+   "title": "منشور الوزارة",
+   "engagement": 77
+  },
+  {
+   "date": "2026-12-13",
+   "time": "14:27",
+   "type": "video",
+   "comments": 35,
+   "shares": 37,
+   "title": "بتروكاست العامرية",
+   "engagement": 72
+  },
+  {
+   "date": "2026-12-08",
+   "time": "18:24",
+   "type": "video",
+   "comments": 32,
+   "shares": 40,
+   "title": "من مقر هيئة الثروة المعدنية",
+   "engagement": 72
+  },
+  {
+   "date": "2026-12-12",
+   "time": "15:06",
+   "type": "photo",
+   "comments": 23,
+   "shares": 41,
+   "title": "السيطرة على كسر خط غاز بسوهاج",
+   "engagement": 64
+  }
+ ],
+ "posts": [
+  {
+   "date": "2026-12-24",
+   "time": "18:30",
+   "type": "photo",
+   "comments": 0,
+   "shares": 3,
+   "title": "10 إجراءات",
+   "engagement": 3
+  },
+  {
+   "date": "2026-12-24",
+   "time": "17:38",
+   "type": "photo",
+   "comments": 1,
+   "shares": 6,
+   "title": "8 حقول",
+   "engagement": 7
+  },
+  {
+   "date": "2026-12-24",
+   "time": "14:00",
+   "type": "photo",
+   "comments": 10,
+   "shares": 9,
+   "title": "وزير البترول يبحث تسريع تنمية القطاعات التعدينية",
+   "engagement": 19
+  },
+  {
+   "date": "2026-12-23",
+   "time": "23:39",
+   "type": "shared",
+   "comments": 0,
+   "shares": 1,
+   "title": "PM NEWS 23-12",
+   "engagement": 1
+  },
+  {
+   "date": "2026-12-22",
+   "time": "20:00",
+   "type": "photo",
+   "comments": 122,
+   "shares": 18,
+   "title": "تكليف المهندسة سوزان حمدي رئيسًا لإيجاس",
+   "engagement": 140
+  },
+  {
+   "date": "2026-12-22",
+   "time": "19:36",
+   "type": "photo",
+   "comments": 6,
+   "shares": 11,
+   "title": "متابعة نتائج دراسة تخزين الغاز",
+   "engagement": 17
+  },
+  {
+   "date": "2026-12-22",
+   "time": "18:47",
+   "type": "shared",
+   "comments": 0,
+   "shares": 0,
+   "title": "PM NEWS 22-12",
+   "engagement": 0
+  },
+  {
+   "date": "2026-12-22",
+   "time": "08:56",
+   "type": "photo",
+   "comments": 11,
+   "shares": 13,
+   "title": "وزيرا البترول والبيئة مشروع استرشادي",
+   "engagement": 24
+  },
+  {
+   "date": "2026-12-21",
+   "time": "22:19",
+   "type": "video",
+   "comments": 0,
+   "shares": 18,
+   "title": "إنتاجنا المحلي هو الأساس",
+   "engagement": 18
+  },
+  {
+   "date": "2026-12-21",
+   "time": "22:01",
+   "type": "shared",
+   "comments": 0,
+   "shares": 0,
+   "title": "PM NEWS 21-12",
+   "engagement": 0
+  },
+  {
+   "date": "2026-12-21",
+   "time": "21:44",
+   "type": "video",
+   "comments": 0,
+   "shares": 19,
+   "title": "وراها تعب ومجهود كبير",
+   "engagement": 19
+  },
+  {
+   "date": "2026-12-21",
+   "time": "21:19",
+   "type": "video",
+   "comments": 8,
+   "shares": 25,
+   "title": "عمرك سألت",
+   "engagement": 33
+  },
+  {
+   "date": "2026-12-21",
+   "time": "18:42",
+   "type": "photo",
+   "comments": 1,
+   "shares": 11,
+   "title": "متابعة مع إيني وبي بي وأباتشي",
+   "engagement": 12
+  },
+  {
+   "date": "2026-12-20",
+   "time": "19:36",
+   "type": "photo",
+   "comments": 12,
+   "shares": 19,
+   "title": "تفقد معملي ميدور وأموك",
+   "engagement": 31
+  },
+  {
+   "date": "2026-12-20",
+   "time": "10:44",
+   "type": "video",
+   "comments": 43,
+   "shares": 17,
+   "title": "بتروكاست الحلقة الثانية",
+   "engagement": 60
+  },
+  {
+   "date": "2026-12-19",
+   "time": "15:58",
+   "type": "photo",
+   "comments": 3,
+   "shares": 11,
+   "title": "الحصاد الأسبوعي",
+   "engagement": 14
+  },
+  {
+   "date": "2026-12-18",
+   "time": "09:09",
+   "type": "photo",
+   "comments": 4,
+   "shares": 6,
+   "title": "بتروجت وإنبي مع بكتل",
+   "engagement": 10
+  },
+  {
+   "date": "2026-12-17",
+   "time": "21:22",
+   "type": "photo",
+   "comments": 10,
+   "shares": 8,
+   "title": "لقاء أعضاء مجلسي النواب والشيوخ",
+   "engagement": 18
+  },
+  {
+   "date": "2026-12-17",
+   "time": "20:20",
+   "type": "shared",
+   "comments": 2,
+   "shares": 2,
+   "title": "PM NEWS 17-12",
+   "engagement": 4
+  },
+  {
+   "date": "2026-12-17",
+   "time": "18:00",
+   "type": "photo",
+   "comments": 2,
+   "shares": 7,
+   "title": "جينيل إنرجي البريطانية",
+   "engagement": 9
+  },
+  {
+   "date": "2026-12-17",
+   "time": "17:45",
+   "type": "video",
+   "comments": 3,
+   "shares": 7,
+   "title": "مباحثات مصرية أردنية",
+   "engagement": 10
+  },
+  {
+   "date": "2026-12-17",
+   "time": "16:53",
+   "type": "photo",
+   "comments": 11,
+   "shares": 11,
+   "title": "مباحثات مصرية أردنية",
+   "engagement": 22
+  },
+  {
+   "date": "2026-12-16",
+   "time": "18:15",
+   "type": "video",
+   "comments": 5,
+   "shares": 14,
+   "title": "اللجنة العليا لإيجبس 2027",
+   "engagement": 19
+  },
+  {
+   "date": "2026-12-16",
+   "time": "16:48",
+   "type": "photo",
+   "comments": 14,
+   "shares": 9,
+   "title": "اللجنة العليا لإيجبس 2027",
+   "engagement": 23
+  },
+  {
+   "date": "2026-12-16",
+   "time": "13:58",
+   "type": "photo",
+   "comments": 14,
+   "shares": 10,
+   "title": "مباحثات إكسون موبيل",
+   "engagement": 24
+  },
+  {
+   "date": "2026-12-16",
+   "time": "09:52",
+   "type": "photo",
+   "comments": 25,
+   "shares": 11,
+   "title": "برامج العمل مع شركات التكنولوجيا",
+   "engagement": 36
+  },
+  {
+   "date": "2026-12-15",
+   "time": "23:04",
+   "type": "shared",
+   "comments": 2,
+   "shares": 1,
+   "title": "PM NEWS 15-12",
+   "engagement": 3
+  },
+  {
+   "date": "2026-12-15",
+   "time": "19:17",
+   "type": "shared",
+   "comments": 11,
+   "shares": 5,
+   "title": "هيئة الثروة المعدنية الدفعة الثانية",
+   "engagement": 16
+  },
+  {
+   "date": "2026-12-15",
+   "time": "17:16",
+   "type": "photo",
+   "comments": 1,
+   "shares": 9,
+   "title": "الرئيس الإقليمي لبي بي",
+   "engagement": 10
+  },
+  {
+   "date": "2026-12-15",
+   "time": "14:29",
+   "type": "photo",
+   "comments": 0,
+   "shares": 6,
+   "title": "حوار وندسور شل",
+   "engagement": 6
+  },
+  {
+   "date": "2026-12-15",
+   "time": "09:07",
+   "type": "photo",
+   "comments": 1,
+   "shares": 7,
+   "title": "حوار وندسور الملك تشارلز",
+   "engagement": 8
+  },
+  {
+   "date": "2026-12-14",
+   "time": "22:24",
+   "type": "shared",
+   "comments": 0,
+   "shares": 0,
+   "title": "PM NEWS 14-12",
+   "engagement": 0
+  },
+  {
+   "date": "2026-12-14",
+   "time": "21:40",
+   "type": "photo",
+   "comments": 1,
+   "shares": 17,
+   "title": "التشاور المجتمعي لالتقاط الكربون",
+   "engagement": 18
+  },
+  {
+   "date": "2026-12-14",
+   "time": "19:32",
+   "type": "photo",
+   "comments": 2,
+   "shares": 10,
+   "title": "مؤتمر الأهرام للطاقة",
+   "engagement": 12
+  },
+  {
+   "date": "2026-12-14",
+   "time": "11:23",
+   "type": "photo",
+   "comments": 9,
+   "shares": 9,
+   "title": "مباحثات SLB وويذرفورد",
+   "engagement": 18
+  },
+  {
+   "date": "2026-12-13",
+   "time": "20:39",
+   "type": "shared",
+   "comments": 0,
+   "shares": 2,
+   "title": "PM NEWS 13-12",
+   "engagement": 2
+  },
+  {
+   "date": "2026-12-13",
+   "time": "19:10",
+   "type": "shared",
+   "comments": 3,
+   "shares": 4,
+   "title": "مؤشرات الأداء",
+   "engagement": 7
+  },
+  {
+   "date": "2026-12-13",
+   "time": "14:37",
+   "type": "photo",
+   "comments": 3,
+   "shares": 11,
+   "title": "اجتماع أوابك رئاسة 2027",
+   "engagement": 14
+  },
+  {
+   "date": "2026-12-13",
+   "time": "14:27",
+   "type": "video",
+   "comments": 35,
+   "shares": 37,
+   "title": "بتروكاست العامرية",
+   "engagement": 72
+  },
+  {
+   "date": "2026-12-12",
+   "time": "20:38",
+   "type": "photo",
+   "comments": 47,
+   "shares": 30,
+   "title": "منشور الوزارة",
+   "engagement": 77
+  },
+  {
+   "date": "2026-12-12",
+   "time": "17:58",
+   "type": "photo",
+   "comments": 1,
+   "shares": 12,
+   "title": "الحصاد الأسبوعي",
+   "engagement": 13
+  },
+  {
+   "date": "2026-12-12",
+   "time": "15:06",
+   "type": "photo",
+   "comments": 23,
+   "shares": 41,
+   "title": "السيطرة على كسر خط غاز بسوهاج",
+   "engagement": 64
+  },
+  {
+   "date": "2026-12-09",
+   "time": "23:57",
+   "type": "photo",
+   "comments": 1815,
+   "shares": 1900,
+   "title": "بيان لجنة التسعير",
+   "engagement": 3715
+  },
+  {
+   "date": "2026-12-09",
+   "time": "20:06",
+   "type": "shared",
+   "comments": 19,
+   "shares": 3,
+   "title": "PM NEWS 09-12",
+   "engagement": 22
+  },
+  {
+   "date": "2026-12-09",
+   "time": "17:47",
+   "type": "shared",
+   "comments": 7,
+   "shares": 11,
+   "title": "وفد دانجوتي",
+   "engagement": 18
+  },
+  {
+   "date": "2026-12-09",
+   "time": "16:14",
+   "type": "shared",
+   "comments": 8,
+   "shares": 8,
+   "title": "صان مصر تفوز",
+   "engagement": 16
+  },
+  {
+   "date": "2026-12-09",
+   "time": "12:23",
+   "type": "photo",
+   "comments": 10,
+   "shares": 15,
+   "title": "تسريع المشروعات الاستراتيجية",
+   "engagement": 25
+  },
+  {
+   "date": "2026-12-09",
+   "time": "11:56",
+   "type": "video",
+   "comments": 5,
+   "shares": 8,
+   "title": "سفيرة قبرص ربط الغاز",
+   "engagement": 13
+  },
+  {
+   "date": "2026-12-09",
+   "time": "09:28",
+   "type": "photo",
+   "comments": 1,
+   "shares": 12,
+   "title": "سفيرة قبرص",
+   "engagement": 13
+  },
+  {
+   "date": "2026-12-08",
+   "time": "21:55",
+   "type": "shared",
+   "comments": 2,
+   "shares": 1,
+   "title": "PM NEWS 8-12",
+   "engagement": 3
+  },
+  {
+   "date": "2026-12-08",
+   "time": "21:10",
+   "type": "photo",
+   "comments": 22,
+   "shares": 15,
+   "title": "أولى ورش العمل",
+   "engagement": 37
+  },
+  {
+   "date": "2026-12-08",
+   "time": "20:40",
+   "type": "video",
+   "comments": 47,
+   "shares": 147,
+   "title": "لحظات فارقة في مستقبل التعدين",
+   "engagement": 194
+  },
+  {
+   "date": "2026-12-08",
+   "time": "18:24",
+   "type": "video",
+   "comments": 32,
+   "shares": 40,
+   "title": "من مقر هيئة الثروة المعدنية",
+   "engagement": 72
+  },
+  {
+   "date": "2026-12-08",
+   "time": "17:29",
+   "type": "photo",
+   "comments": 42,
+   "shares": 45,
+   "title": "من مقر هيئة الثروة المعدنية",
+   "engagement": 87
+  },
+  {
+   "date": "2026-12-07",
+   "time": "21:14",
+   "type": "video",
+   "comments": 10,
+   "shares": 11,
+   "title": "اتفاقية توريد خام الفوسفات",
+   "engagement": 21
+  },
+  {
+   "date": "2026-12-07",
+   "time": "21:09",
+   "type": "photo",
+   "comments": 28,
+   "shares": 19,
+   "title": "اتفاقية توريد خام الفوسفات",
+   "engagement": 47
+  },
+  {
+   "date": "2026-12-06",
+   "time": "22:25",
+   "type": "shared",
+   "comments": 0,
+   "shares": 0,
+   "title": "استثمارات مرتقبة",
+   "engagement": 0
+  },
+  {
+   "date": "2026-12-06",
+   "time": "18:25",
+   "type": "photo",
+   "comments": 16,
+   "shares": 9,
+   "title": "بيان مشترك الاستثمار والبترول",
+   "engagement": 25
+  },
+  {
+   "date": "2026-12-06",
+   "time": "14:11",
+   "type": "shared",
+   "comments": 9,
+   "shares": 2,
+   "title": "استقبال الرئيس لدانجوتي",
+   "engagement": 11
+  },
+  {
+   "date": "2026-12-06",
+   "time": "13:49",
+   "type": "shared",
+   "comments": 13,
+   "shares": 1,
+   "title": "اجتماع الرئيس",
+   "engagement": 14
+  },
+  {
+   "date": "2026-12-05",
+   "time": "14:11",
+   "type": "photo",
+   "comments": 15,
+   "shares": 11,
+   "title": "الحصاد الأسبوعي",
+   "engagement": 26
+  },
+  {
+   "date": "2026-12-04",
+   "time": "20:50",
+   "type": "photo",
+   "comments": 96,
+   "shares": 57,
+   "title": "منظومة تقييم أداء العاملين",
+   "engagement": 153
+  },
+  {
+   "date": "2026-12-04",
+   "time": "05:05",
+   "type": "shared",
+   "comments": 26,
+   "shares": 1,
+   "title": "هيئة الثروة المعدنية Zijin",
+   "engagement": 27
+  },
+  {
+   "date": "2026-12-04",
+   "time": "05:05",
+   "type": "shared",
+   "comments": 0,
+   "shares": 0,
+   "title": "هيئة الثروة المعدنية BHP",
+   "engagement": 0
+  },
+  {
+   "date": "2026-12-04",
+   "time": "05:05",
+   "type": "shared",
+   "comments": 9,
+   "shares": 1,
+   "title": "أنجلو جولد أشانتي",
+   "engagement": 10
+  },
+  {
+   "date": "2026-12-04",
+   "time": "05:05",
+   "type": "shared",
+   "comments": 11,
+   "shares": 3,
+   "title": "مصر تستعرض",
+   "engagement": 14
+  },
+  {
+   "date": "2026-12-03",
+   "time": "21:38",
+   "type": "shared",
+   "comments": 0,
+   "shares": 3,
+   "title": "PM NEWS 3-12",
+   "engagement": 3
+  },
+  {
+   "date": "2026-12-03",
+   "time": "19:32",
+   "type": "photo",
+   "comments": 32,
+   "shares": 19,
+   "title": "تشديد الرقابة",
+   "engagement": 51
+  },
+  {
+   "date": "2026-12-03",
+   "time": "17:07",
+   "type": "photo",
+   "comments": 32,
+   "shares": 10,
+   "title": "مائدة مستديرة",
+   "engagement": 42
+  },
+  {
+   "date": "2026-12-03",
+   "time": "11:19",
+   "type": "video",
+   "comments": 19,
+   "shares": 29,
+   "title": "بيكر هيوز 100 بئر",
+   "engagement": 48
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:00",
+   "type": "photo",
+   "comments": 32,
+   "shares": 22,
+   "title": "بيكر هيوز",
+   "engagement": 54
+  },
+  {
+   "date": "2026-12-02",
+   "time": "22:13",
+   "type": "shared",
+   "comments": 1,
+   "shares": 0,
+   "title": "PM NEWS 2-12",
+   "engagement": 1
+  },
+  {
+   "date": "2026-12-02",
+   "time": "13:35",
+   "type": "photo",
+   "comments": 16,
+   "shares": 149,
+   "title": "نفي ما تم تداوله",
+   "engagement": 165
+  },
+  {
+   "date": "2026-12-01",
+   "time": "19:56",
+   "type": "shared",
+   "comments": 4,
+   "shares": 3,
+   "title": "PM NEWS 1-12",
+   "engagement": 7
+  },
+  {
+   "date": "2026-11-30",
+   "time": "22:21",
+   "type": "shared",
+   "comments": 1,
+   "shares": 2,
+   "title": "PM NEWS 30-11",
+   "engagement": 3
+  },
+  {
+   "date": "2026-11-30",
+   "time": "15:51",
+   "type": "photo",
+   "comments": 11,
+   "shares": 3,
+   "title": "نائب رئيس الوزراء العراقي",
+   "engagement": 14
+  },
+  {
+   "date": "2026-11-30",
+   "time": "13:02",
+   "type": "photo",
+   "comments": 11,
+   "shares": 7,
+   "title": "مباحثات بغداد",
+   "engagement": 18
+  },
+  {
+   "date": "2026-11-29",
+   "time": "21:40",
+   "type": "shared",
+   "comments": 15,
+   "shares": 14,
+   "title": "إجراءات شركات نقل المواد البترولية",
+   "engagement": 29
+  },
+  {
+   "date": "2026-11-25",
+   "time": "18:40",
+   "type": "photo",
+   "comments": 12,
+   "shares": 6,
+   "title": "شيفرون",
+   "engagement": 18
+  },
+  {
+   "date": "2026-11-25",
+   "time": "18:26",
+   "type": "video",
+   "comments": 5,
+   "shares": 8,
+   "title": "أركيوس إنرجي",
+   "engagement": 13
+  },
+  {
+   "date": "2026-11-25",
+   "time": "17:33",
+   "type": "photo",
+   "comments": 9,
+   "shares": 7,
+   "title": "أركيوس إنرجي",
+   "engagement": 16
+  },
+  {
+   "date": "2026-11-24",
+   "time": "22:17",
+   "type": "shared",
+   "comments": 5,
+   "shares": 2,
+   "title": "PM NEWS 24-11",
+   "engagement": 7
+  },
+  {
+   "date": "2026-11-24",
+   "time": "17:58",
+   "type": "video",
+   "comments": 6,
+   "shares": 9,
+   "title": "قيادات شل العالمية",
+   "engagement": 15
+  },
+  {
+   "date": "2026-11-24",
+   "time": "16:20",
+   "type": "photo",
+   "comments": 41,
+   "shares": 9,
+   "title": "قيادات شل العالمية",
+   "engagement": 50
+  },
+  {
+   "date": "2026-11-24",
+   "time": "15:04",
+   "type": "shared",
+   "comments": 15,
+   "shares": 1,
+   "title": "رئيس الوزراء يتابع",
+   "engagement": 16
+  }
+ ]
+}
