@@ -40,6 +40,27 @@ footer{text-align:center;color:var(--mut);padding:22px;font-size:13px}
 <div class="wrap" id="app" style="display:none">
 <div class="grid" id="stats"></div>
 <h2>نمو المتابعين (آخر 30 يوم)</h2><canvas id="chart" width="1000" height="220"></canvas>
+<h2>تحليل الشهر (24 نوفمبر – 24 ديسمبر 2026)</h2>
+<div class="grid">
+<div class="card"><div class="n" id="mPosts">—</div><div class="l">منشور في الشهر</div></div>
+<div class="card"><div class="n" id="mEng">—</div><div class="l">إجمالي التفاعل الظاهر</div></div>
+<div class="card"><div class="n">5–8 مساءً</div><div class="l">أفضل وقت نشر</div></div>
+<div class="card"><div class="n">الثلاثاء</div><div class="l">أقوى يوم</div></div>
+</div>
+<div class="post"><b>الخلاصة القصيرة</b><br>
+• أفضل وقت: <b>5–8 مساءً</b> (متوسط تفاعل 35.1 للمنشور) وبعده الظهر 12–4 (32.3). أضعف وقت: بعد 9 بالليل (13.7) — منشورات PM NEWS الليلية شبه بلا تفاعل.<br>
+• أقوى يوم: <b>الثلاثاء</b>، وبعده السبت والجمعة. أضعف يوم: الاثنين.<br>
+• الفيديو الأصلي أقوى نوع (متوسط 43.4)، الصور 34.7، والمنشورات المُعاد نشرها أضعف بكتير (8.7).<br>
+• أقوى منشور بالشهر: بيان لجنة التسعير 9 ديسمبر (1815 تعليق + 1.9 ألف مشاركة) — أخبار الأسعار والقرارات اللي تهم الناس مباشرة هي اللي بتولّع التفاعل.<br>
+<small>التفاعل = تعليقات + مشاركات ظاهرة للعامة. الـreach والمشاهدات واللايكات للأدمن فقط. متوسطات الوقت/اليوم/النوع من غير منشور التسعير الاستثنائي عشان ما يبوّظش المقارنة.</small></div>
+<div id="mTop"></div>
+<script>
+fetch('data/month.json').then(r=>r.json()).then(m=>{
+ document.getElementById('mPosts').textContent=m.posts_count;
+ document.getElementById('mEng').textContent=(m.comments_total+m.shares_total).toLocaleString('ar-EG');
+ document.getElementById('mTop').innerHTML='<h2>أقوى 10 منشورات في الشهر</h2>'+m.top_posts.map((p,i)=>`<div class="post"><span class="rank">${i+1}</span><b>${p.title}</b><br><small>${p.date} ${p.time} · تعليقات ${p.comments} · مشاركات ${p.shares} · التفاعل ${p.engagement}</small></div>`).join('');
+}).catch(()=>{});
+</script>
 <h2>منشورات الأسبوع — مرتبة من الأكثر تفاعلًا</h2><div id="posts"></div>
 </div>
 <footer>بيانات عامة ظاهرة لزوار الصفحة الرسمية EgyptMOPMR · تُحدَّث يوميًا تلقائيًا</footer>
