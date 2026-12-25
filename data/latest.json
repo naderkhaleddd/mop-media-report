@@ -1,119 +1,148 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "name": "الصفحة الرسمية",
  "followers_visible": "572 ألف",
+ "followers_delta": 0,
  "week": {
-  "from": "2026-12-18",
-  "to": "2026-12-24",
-  "posts_count": 15,
-  "comments_total": 220,
-  "shares_total": 175
+  "from": "2026-12-19",
+  "to": "2026-12-25",
+  "posts_count": 19,
+  "comments_total": 227,
+  "shares_total": 221
  },
  "posts": [
   {
+   "date": "2026-12-25 00:09",
+   "title": "PM NEWS | 24-12-2026",
+   "comments": 0,
+   "shares": 0,
+   "link": "https://www.facebook.com/EgyptMOPMR"
+  },
+  {
+   "date": "2026-12-24 20:03",
+   "title": "وزارة البترول تتوسع في تطبيق التكنولوجيا",
+   "comments": 3,
+   "shares": 12,
+   "link": "https://www.facebook.com/EgyptMOPMR"
+  },
+  {
+   "date": "2026-12-24 19:33",
+   "title": "890 بئرًا",
+   "comments": 1,
+   "shares": 8,
+   "link": "https://www.facebook.com/EgyptMOPMR"
+  },
+  {
+   "date": "2026-12-24 18:30",
+   "title": "10 إجراءات",
+   "comments": 0,
+   "shares": 7,
+   "link": "https://www.facebook.com/EgyptMOPMR"
+  },
+  {
+   "date": "2026-12-24 17:38",
+   "title": "8 حقول",
+   "comments": 3,
+   "shares": 20,
+   "link": "https://www.facebook.com/EgyptMOPMR"
+  },
+  {
    "date": "2026-12-24 14:00",
    "title": "وزير البترول يبحث تسريع تنمية القطاعات التعدينية",
-   "comments": 10,
-   "shares": 7,
-   "link": "#"
+   "comments": 11,
+   "shares": 11,
+   "link": "https://www.facebook.com/EgyptMOPMR"
   },
   {
    "date": "2026-12-23 23:39",
    "title": "PM NEWS | 23-12-2026",
    "comments": 0,
    "shares": 1,
-   "link": "#"
+   "link": "https://www.facebook.com/EgyptMOPMR"
   },
   {
    "date": "2026-12-22 20:00",
-   "title": "تكليف المهندسة سوزان حمدي رئيسًا لإيجاس",
-   "comments": 122,
+   "title": "تكليف المهندسة سوزان سمير الجمل رئيسًا تنفيذيًا لجهاز تنظيم أنشطة سوق الغاز",
+   "comments": 125,
    "shares": 18,
-   "link": "#"
+   "link": "https://www.facebook.com/EgyptMOPMR"
   },
   {
    "date": "2026-12-22 19:36",
    "title": "متابعة نتائج دراسة مشروع تخزين الغاز",
    "comments": 6,
    "shares": 11,
-   "link": "#"
+   "link": "https://www.facebook.com/EgyptMOPMR"
   },
   {
    "date": "2026-12-22 18:47",
    "title": "PM NEWS | 22-12-2026",
    "comments": 0,
    "shares": 0,
-   "link": "#"
+   "link": "https://www.facebook.com/EgyptMOPMR"
   },
   {
    "date": "2026-12-22 08:56",
    "title": "وزيرا البترول والبيئة — مشروع استرشادي",
    "comments": 11,
    "shares": 13,
-   "link": "#"
+   "link": "https://www.facebook.com/EgyptMOPMR"
   },
   {
    "date": "2026-12-21 22:19",
    "title": "إنتاجنا المحلي هو الأساس (ريل)",
    "comments": 0,
-   "shares": 17,
-   "link": "#"
+   "shares": 18,
+   "link": "https://www.facebook.com/EgyptMOPMR"
   },
   {
    "date": "2026-12-21 22:01",
    "title": "PM NEWS | 21-12-2026",
    "comments": 0,
    "shares": 0,
-   "link": "#"
+   "link": "https://www.facebook.com/EgyptMOPMR"
   },
   {
    "date": "2026-12-21 21:44",
    "title": "وراها تعب ومجهود كبير (ريل)",
    "comments": 0,
    "shares": 19,
-   "link": "#"
+   "link": "https://www.facebook.com/EgyptMOPMR"
   },
   {
    "date": "2026-12-21 21:19",
    "title": "عمرك سألت… (ريل)",
    "comments": 8,
    "shares": 25,
-   "link": "#"
+   "link": "https://www.facebook.com/EgyptMOPMR"
   },
   {
    "date": "2026-12-21 18:42",
    "title": "متابعة مع إيني وبي بي وأباتشي وبتروبل",
    "comments": 1,
    "shares": 11,
-   "link": "#"
+   "link": "https://www.facebook.com/EgyptMOPMR"
   },
   {
    "date": "2026-12-20 19:36",
    "title": "تفقد معملي ميدور وأموك بالإسكندرية",
    "comments": 12,
    "shares": 19,
-   "link": "#"
+   "link": "https://www.facebook.com/EgyptMOPMR"
   },
   {
    "date": "2026-12-20 10:44",
    "title": "بتروكاست — الحلقة الثانية",
    "comments": 43,
    "shares": 17,
-   "link": "#"
+   "link": "https://www.facebook.com/EgyptMOPMR"
   },
   {
    "date": "2026-12-19 15:58",
    "title": "الحصاد الأسبوعي لأنشطة الوزارة",
    "comments": 3,
    "shares": 11,
-   "link": "#"
-  },
-  {
-   "date": "2026-12-18 09:09",
-   "title": "بتروجت وإنبي توقعان مع بكتل العالمية",
-   "comments": 4,
-   "shares": 6,
-   "link": "#"
+   "link": "https://www.facebook.com/EgyptMOPMR"
   }
  ],
  "note": "reactions total visible to Page admins only"
